@@ -1,0 +1,7 @@
+*.mph~
+*.swp
+__pycache__/
+*.pyc
+sweep_results/
+tmp.mph
+*.log
